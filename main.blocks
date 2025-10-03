@@ -1,0 +1,61 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="Q^Fi*)lM%dx1s5r$3]Ai">dado</variable></variables><block type="device_gesture_event" id="ksNY[FT`SqRuM5++SFqb" x="0" y="0"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_leds" id="Hk);EFHKk*$Y8LkCqa)K"><field name="LEDS">`
+        # . . . . 
+        # # . . . 
+        # # # . . 
+        # # . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="r}{;]Jv`^MjXG~LRi@d^"><field name="LEDS">`
+        # # # # # 
+        . # # # . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="a@i45Y#q^bk`RIm?p|]f"><field name="LEDS">`
+        . . . . # 
+        . . . # # 
+        . . # # # 
+        . . . # # 
+        . . . . #
+        `</field><next><block type="device_show_leds" id="`ijtheU/Sk=HM+J`_P:8"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . # # # . 
+        # # # # #
+        `</field><next><block type="variables_change" id=",ss+UrHhxXoyTBq*;SYW"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field><value name="VALUE"><shadow type="math_number" id="LF|^)pMUeTT4Fd.;{y=z"><field name="NUM">1</field></shadow><block type="device_random" id="1UQxn*Z6)!Vx7S/VlU%I"><value name="min"><shadow type="math_number" id="oea%!GV~M2V@6Q3@)XZd"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="AQV[pNbu|.n1Dxi*k|Px"><field name="NUM">6</field></shadow></value></block></value><next><block type="controls_if" id="#e`~?E*-fzUHF(Ewy,,2"><mutation elseif="4" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="U3|/q[BV1CQ~#=UQP{Xf"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="j(h`:8cPds@j]+L|Jx%C"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="1K+d+U#s(L_F83u+oFkQ"><field name="NUM">0</field></shadow><block type="variables_get" id="GzeS)#r)+ExwlsXIlB4{"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field></block></value><value name="B"><shadow type="math_number" id="dV3AyC_Y`KkQ}lY(Xc@q"><field name="NUM">1</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="ZAv@}}=meE5Yf?=!+fF0"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="8T*QW],~_/-{;x5~|%Z="><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="q*MQ2yGtIrx~?U--$$FF"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="CIi~Qd;b_DjHa$MNX.YO"><field name="NUM">0</field></shadow><block type="variables_get" id="J8Y!@=wWt-?28nJnR9x@"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field></block></value><value name="B"><shadow type="math_number" id="?:vq$]TCuP+_~on*_Gfu"><field name="NUM">2</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="vAz,cll3sIYekVTNr3(k"><field name="LEDS">`
+        . . . . . 
+        . # . . . 
+        . . . . . 
+        . . . # . 
+        . . . . .
+        `</field></block></statement><value name="IF2"><shadow type="logic_boolean" id="5[qwmO/cMx.|k}8H(jrJ"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="pJ)l;qu@I#UO^T:!ko|V"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="WIVrlXUi$0e+:FO))VgQ"><field name="NUM">0</field></shadow><block type="variables_get" id="*w`p,7BT|C1.Qflaf,:)"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field></block></value><value name="B"><shadow type="math_number" id="m~2=q^W/[3aOMj|9?jbL"><field name="NUM">3</field></shadow></value></block></value><statement name="DO2"><block type="device_show_leds" id="JXqrlj,9r#YTl[%.HX`2"><field name="LEDS">`
+        # . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . #
+        `</field></block></statement><value name="IF3"><shadow type="logic_boolean" id=":FPnN,AlkcXdfHm5OB0W"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="7`P4mFpvGO5{$%8h47n["><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="JMR1.NAk[?B5$9BAN$sF"><field name="NUM">0</field></shadow><block type="variables_get" id="eiD~0YXr.Er$FT(]Z]_?"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field></block></value><value name="B"><shadow type="math_number" id=":?aQ%D2u},`]@wRPx:u*"><field name="NUM">4</field></shadow></value></block></value><statement name="DO3"><block type="device_show_leds" id="K8H*%k$nD+-N[79AnXA3"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></statement><value name="IF4"><shadow type="logic_boolean" id="FwqP-8,w:fvMZlHE%r63"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="d1.FfCNgG_|^YneP1]mC"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="=J^bg.REI,TsROJU*8=^"><field name="NUM">0</field></shadow><block type="variables_get" id="+#/()_IOYV;%)?9:mr~)"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field></block></value><value name="B"><shadow type="math_number" id="^EL$WKV51^|rE8r3Hq|w"><field name="NUM">5</field></shadow></value></block></value><statement name="DO4"><block type="device_show_leds" id="l*7R#HP(S$ihcESn!EJ~"><field name="LEDS">`
+        # . . . # 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        # . . . #
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="HVs|T=tq^`p?/rG,}1=)"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # .
+        `</field></block></statement><next><block type="device_pause" id="n`{V`U{=m3;U^;jxyFJF"><value name="pause"><shadow type="timePicker" id="Vtwwfkmg3PyctOs.c5$Z"><field name="ms">2000</field></shadow></value><next><block type="variables_set" id="skk_YOXc`Cf{u*s%l!fm"><field name="VAR" id="Q^Fi*)lM%dx1s5r$3]Ai">dado</field><value name="VALUE"><shadow type="math_number" id="+9dIf_43Skt(-=_aaZ1["><field name="NUM">0</field></shadow></value><next><block type="device_clear_display" id="I?YdTOGFBzvV3sG|E_O8"></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
